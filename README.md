@@ -2,7 +2,7 @@
 
 Linux 雲端開發環境；建立容器後自動安裝最新版 Codex CLI。
 
-[建立 Codespace](https://codespaces.new/anthonylam1030/codex-codespace)
+[建立 Codespace](https://codespaces.new/gemcodex/codex-codespace)
 
 ## 開始使用
 
